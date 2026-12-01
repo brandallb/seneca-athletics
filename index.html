@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Seneca Athletics Schedule</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:transparent;font:14px Verdana,Geneva,Tahoma,sans-serif;color:#172131}main{max-width:1120px;margin:auto;padding:16px}header{background:#141c29;color:#fff;border-top:5px solid #c51e30;padding:24px 22px;border-radius:14px}h1{font-size:clamp(27px,5vw,42px);margin:8px 0 10px;letter-spacing:-1px}.eyebrow{font-size:11px;font-weight:bold;letter-spacing:1.4px;text-transform:uppercase;color:#ffb5bc}.muted{color:#cbd3de;font-size:12px;line-height:1.6}.notice{margin:16px 0;padding:14px 16px;background:#f7f8fa;border:1px solid #dce1e8;border-left:4px solid #c51e30;border-radius:9px;color:#475569;font-size:12px;line-height:1.7}.notice strong{display:block;color:#ad192a;text-transform:uppercase;letter-spacing:.8px;font-size:11px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}button,a{font:inherit}button{cursor:pointer;padding:9px 12px;background:white;border:1px solid #d7dde5;border-radius:6px;font-size:11px;font-weight:bold;color:#455263}button[aria-pressed=true]{background:#172131;color:white;border-color:#172131}button:focus-visible,a:focus-visible{outline:3px solid #2459b8;outline-offset:3px}.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}article{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dce1e8;border-radius:12px;overflow:hidden}article.today{border-color:#c51e30}.date{background:#f3f5f8;color:#455263;padding:12px 15px;font-size:11px;text-transform:uppercase;letter-spacing:.5px;font-weight:bold;line-height:1.5}.today .date{background:#b91f2f;color:white}.canceled .date{background:#677282;color:white}.content{padding:17px;flex:1;display:flex;flex-direction:column}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.sport{color:#b51d2e;text-transform:uppercase;font-size:11px;font-weight:bold;letter-spacing:.7px}.side{padding:5px 8px;border-radius:4px;background:#e9edf2;color:#445164;font-size:10px;font-weight:bold}.side.home{background:#b91f2f;color:white}h2{font-size:clamp(19px,3vw,25px);line-height:1.25;overflow-wrap:anywhere;margin:10px 0 7px;letter-spacing:-.5px}.group{font-size:10px;font-weight:bold;letter-spacing:.6px;color:#596575;margin:0 0 14px}.times{background:#f5f7fa;border:1px solid #e0e5eb;border-radius:8px;overflow:hidden;margin-top:auto}.time{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px;font-size:12px;color:#596575}.time+.time{border-top:1px solid #e0e5eb}.time strong{white-space:nowrap;color:#172131;font-size:14px}.venue{font-size:12px;color:#455263;line-height:1.5;margin:12px 0 0}.cancel{color:#a51b2b;font-size:12px;font-weight:bold;margin:0 0 12px}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a,footer a{padding:10px 12px;border:1px solid #d5dce5;border-radius:6px;font-size:11px;font-weight:bold;text-decoration:none;color:#172131;background:white}footer{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}footer a{background:#172131;color:white;text-align:center;flex:1 1 180px}.empty{background:#f7f8fa;border:1px solid #dce1e8;border-radius:10px;padding:24px;text-align:center;font-size:13px;line-height:1.6}
+</style></head><body><main>
+<header><div class="eyebrow">Seneca R-7 School District</div><h1>Athletics Schedule</h1><div class="muted" id="range"></div><div class="muted" id="status" style="margin-top:10px"></div></header>
+<div class="notice"><strong>Schedule Notice</strong>Athletic events and schedules are subject to change without notice due to circumstances beyond our control. Please check with the school if you have any questions.</div>
+<nav class="filters" aria-label="Filter athletics events"><button data-filter="ALL" aria-pressed="true">All Events</button><button data-filter="HS" aria-pressed="false">High School</button><button data-filter="JH" aria-pressed="false">Junior High</button><button data-filter="HOME" aria-pressed="false">Home Events</button><button data-filter="AWAY" aria-pressed="false">Away Events</button></nav>
+<div id="events" class="events" aria-live="polite"></div><footer><a href="https://www.mshsaa.org/MySchool/CalendarList.aspx?s=190" target="_blank" rel="noopener noreferrer">Official MSHSAA Schedule</a></footer>
+</main>
+<!-- AUTOMATION: update ONLY the JSON event data and publication metadata below; no private email content. -->
+<script type="application/json" id="athletics-data">
+{
+  "updated": "2026-12-01",
+  "events": [
+    {
+      "date": "2026-11-30",
+      "sport": "Girls Basketball",
+      "title": "Nevada",
+      "side": "AWAY",
+      "group": "JH",
+      "times": [
+        [
+          "Junior High",
+          "5:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-11-30",
+      "sport": "Boys Basketball",
+      "title": "Monett Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "7:45 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "Girls Basketball",
+      "title": "Aurora",
+      "side": "HOME",
+      "group": "JH",
+      "times": [
+        [
+          "Junior High",
+          "5:00 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "Wrestling",
+      "title": "Nevada",
+      "side": "AWAY",
+      "group": "JH",
+      "times": [
+        [
+          "Junior High",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "Girls Basketball",
+      "title": "Diamond Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "Boys Basketball",
+      "title": "Monett Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-02",
+      "sport": "Boys Basketball",
+      "title": "Monett Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "Girls Basketball",
+      "title": "McDonald County",
+      "side": "AWAY",
+      "group": "JH",
+      "times": [
+        [
+          "Junior High",
+          "5:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "Wrestling",
+      "title": "Grove",
+      "side": "AWAY",
+      "group": "MIXED",
+      "times": [
+        [
+          "Varsity / Junior High",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "Girls Basketball",
+      "title": "Diamond Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-04",
+      "sport": "Girls Wrestling",
+      "title": "McDonald County Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Girls Wrestling",
+          "4:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-04",
+      "sport": "Girls Basketball",
+      "title": "Diamond Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "Wrestling",
+      "title": "Seneca Tournament",
+      "side": "HOME",
+      "group": "JH",
+      "times": [
+        [
+          "Junior High",
+          "9:00 AM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "Girls Basketball",
+      "title": "Diamond Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-10",
+      "sport": "Boys Basketball",
+      "title": "Thomas Jefferson Independent Day",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "5:30 PM"
+        ],
+        [
+          "Varsity",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "sport": "Boys Basketball",
+      "title": "Reeds Spring",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "5:00 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "sport": "Girls Basketball",
+      "title": "Southwest (Washburn)",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-12",
+      "sport": "Boys Wrestling",
+      "title": "Carl Junction Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-15",
+      "sport": "Boys Wrestling",
+      "title": "Pittsburg High School",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-15",
+      "sport": "Boys Basketball",
+      "title": "Carl Junction",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "Basketball",
+      "title": "Lighthouse Sr. High",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV Boys",
+          "4:30 PM"
+        ],
+        [
+          "Varsity Girls",
+          "6:00 PM"
+        ],
+        [
+          "Varsity Boys",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-21",
+      "sport": "Girls Basketball",
+      "title": "Springfield Catholic",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-22",
+      "sport": "Boys Basketball",
+      "title": "Carthage",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-22",
+      "sport": "Boys Wrestling",
+      "title": "Odessa Quad",
+      "side": "",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "Boys Basketball",
+      "title": "44th Annual Southwest Boys Holiday Tournament",
+      "side": "",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "Girls Basketball",
+      "title": "13th Annual Southwest Girls Holiday Tournament",
+      "side": "",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-04",
+      "sport": "Wrestling",
+      "title": "Webb City",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Boys V / JV & Varsity Girls",
+          "6:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-04",
+      "sport": "Girls Basketball",
+      "title": "Mt. Vernon",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-05",
+      "sport": "Boys Basketball",
+      "title": "Mt. Vernon",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-07",
+      "sport": "Wrestling",
+      "title": "Carl Junction",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Boys V / JV & Varsity Girls",
+          "1:00 PM"
+        ],
+        [
+          "JV Girls",
+          "2:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-07",
+      "sport": "Basketball",
+      "title": "Monett",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman Boys",
+          "4:30 PM"
+        ],
+        [
+          "JV Boys / JV Girls",
+          "6:00 PM"
+        ],
+        [
+          "Varsity Boys / Varsity Girls",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-08",
+      "sport": "Boys Basketball",
+      "title": "Diamond",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-08",
+      "sport": "Girls Basketball",
+      "title": "New Heights Christian",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:15 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-08",
+      "sport": "Girls Wrestling",
+      "title": "Monett Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-09",
+      "sport": "Boys Wrestling",
+      "title": "Seneca JV Tournament",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-12",
+      "sport": "Boys Basketball",
+      "title": "El Dorado Springs",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:15 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-13",
+      "sport": "Girls Wrestling",
+      "title": "Newton Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-14",
+      "sport": "Girls Basketball",
+      "title": "Parkview",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "5:30 PM"
+        ],
+        [
+          "Varsity",
+          "6:45 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-15",
+      "sport": "Boys Basketball",
+      "title": "Hollister",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-15",
+      "sport": "Boys Wrestling",
+      "title": "Newton Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-18",
+      "sport": "Boys Basketball",
+      "title": "Lancer Classic",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-18",
+      "sport": "Boys Basketball",
+      "title": "Mt. Vernon Freshman Tournament",
+      "side": "",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-18",
+      "sport": "Girls Basketball",
+      "title": "Lancer Classic",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-21",
+      "sport": "Wrestling",
+      "title": "Monett",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ],
+        [
+          "Boys V / JV",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-22",
+      "sport": "Boys Wrestling",
+      "title": "Big 8 Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-26",
+      "sport": "Wrestling",
+      "title": "Cassville",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "5:00 PM"
+        ],
+        [
+          "Varsity Boys",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-26",
+      "sport": "Boys Basketball",
+      "title": "Southwest (Washburn)",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-28",
+      "sport": "Girls Basketball",
+      "title": "East Newton",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-29",
+      "sport": "Boys Basketball",
+      "title": "East Newton",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-29",
+      "sport": "Girls Wrestling",
+      "title": "Peoples Bank Tournament",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "TBA"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-30",
+      "sport": "Boys Wrestling",
+      "title": "Peoples Bank of Seneca Tournament",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "TBA"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-01",
+      "sport": "Girls Basketball",
+      "title": "Cassville",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-02",
+      "sport": "Boys Wrestling",
+      "title": "Carthage",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Boys",
+          "5:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-02",
+      "sport": "Boys Basketball",
+      "title": "Cassville",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-03",
+      "sport": "Boys Wrestling",
+      "title": "Joplin",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity / JV",
+          "6:00 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-04",
+      "sport": "Girls Basketball",
+      "title": "Nevada",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-04",
+      "sport": "Boys Basketball",
+      "title": "Sarcoxie",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-05",
+      "sport": "Boys Basketball",
+      "title": "Nevada",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-08",
+      "sport": "Girls Basketball",
+      "title": "Aurora",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-09",
+      "sport": "Boys Basketball",
+      "title": "Aurora",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-12",
+      "sport": "Basketball",
+      "title": "McDonald County",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman Boys",
+          "4:30 PM"
+        ],
+        [
+          "JV Boys / Varsity Girls",
+          "6:00 PM"
+        ],
+        [
+          "Varsity Boys / JV Girls",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-15",
+      "sport": "Girls Basketball",
+      "title": "Lamar",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-16",
+      "sport": "Boys Basketball",
+      "title": "Lamar",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-18",
+      "sport": "Basketball",
+      "title": "Exeter",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity Girls",
+          "5:30 PM"
+        ],
+        [
+          "JV Boys",
+          "6:00 PM"
+        ],
+        [
+          "Varsity Boys",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-23",
+      "sport": "Boys Basketball",
+      "title": "Strafford",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Freshman",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-25",
+      "sport": "Girls Basketball",
+      "title": "Hollister",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "JV",
+          "6:00 PM"
+        ],
+        [
+          "Varsity",
+          "7:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-18",
+      "sport": "Baseball",
+      "title": "Wyandotte Festival",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "TBA"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-25",
+      "sport": "Baseball",
+      "title": "Cassville/Seneca Tournament",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "TBA"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-03-31",
+      "sport": "Baseball",
+      "title": "Monett Tournament",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "TBA"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-06",
+      "sport": "Baseball",
+      "title": "Cassville",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-08",
+      "sport": "Baseball",
+      "title": "Nevada",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-09",
+      "sport": "Baseball",
+      "title": "Strafford",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-12",
+      "sport": "Baseball",
+      "title": "Hollister",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-13",
+      "sport": "Baseball",
+      "title": "McDonald County",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-20",
+      "sport": "Baseball",
+      "title": "Mt. Vernon",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-22",
+      "sport": "Baseball",
+      "title": "Lamar",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-24",
+      "sport": "Baseball",
+      "title": "Purdy",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "11:00 AM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-24",
+      "sport": "Baseball",
+      "title": "Diamond",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "1:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-27",
+      "sport": "Baseball",
+      "title": "Monett",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-04-29",
+      "sport": "Baseball",
+      "title": "East Newton",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-04",
+      "sport": "Baseball",
+      "title": "Aurora",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-07",
+      "sport": "Baseball",
+      "title": "Galena",
+      "side": "HOME",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "4:30 PM"
+        ],
+        [
+          "JV",
+          "6:30 PM"
+        ]
+      ],
+      "venue": "Seneca",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-05-11",
+      "sport": "Baseball",
+      "title": "El Dorado Springs",
+      "side": "AWAY",
+      "group": "HS",
+      "times": [
+        [
+          "Varsity",
+          "5:00 PM"
+        ],
+        [
+          "JV",
+          "7:00 PM"
+        ]
+      ],
+      "venue": "",
+      "status": "scheduled"
+    }
+  ]
+}
+</script>
+<script>
+(function(){
+"use strict";
+const dataset=JSON.parse(document.getElementById("athletics-data").textContent);
+const events=document.getElementById("events"), range=document.getElementById("range"), status=document.getElementById("status");
+let filter="ALL";
+const dt=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"});
+function today(){const p=Object.fromEntries(dt.formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day}
+function plus(d,n){const t=new Date(d+"T12:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)}
+function fmt(d,options){return new Intl.DateTimeFormat("en-US",{timeZone:"UTC",...options}).format(new Date(d+"T12:00:00Z"))}
+function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
+function add(parent,tag,cls,txt){const n=el(tag,cls,txt);parent.append(n);return n}
+function norm(x){return String(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+function key(e){return [e.date,norm(e.sport),norm(e.title),e.group].join("|")}
+function minute(t){const m=String(t).match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);return m?(+m[1]%12+(m[3].toUpperCase()==="PM"?12:0))*60+(+m[2]):1441}
+function start(e){return Math.min(...e.times.map(t=>minute(t[1])))}
+function link(parent,label,url){const a=add(parent,"a","",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer"}
+function safeURL(s){try{const u=new URL(s);return u.protocol==="https:"&&/^(?:[a-z0-9-]+\.)*(?:mshsaa\.org|mshsaa\.tv)$/i.test(u.hostname)?u.href:""}catch{return ""}}
+function card(e,d){
+const canceled=e.status==="canceled", now=e.date<=d&&(e.endDate||e.date)>=d;
+const a=el("article",(now?"today ":"")+(canceled?"canceled":""));
+let label=fmt(e.date,{weekday:"long",month:"long",day:"numeric"});
+if(e.endDate&&e.endDate>e.date)label+=" to "+fmt(e.endDate,{month:"short",day:"numeric"});
+add(a,"div","date",(canceled?"Canceled | ":now?"Happening Today | ":"")+label);
+const c=add(a,"div","content"), r=add(c,"div","row");
+add(r,"span","sport",e.sport);
+if(e.side)add(r,"span","side"+(e.side==="HOME"?" home":""),e.side);
+const tournament=/tournament|classic|festival|invitational|quad|jamboree/i.test(e.title);
+add(c,"h2","",tournament||!e.side?e.title:"Seneca "+(e.side==="HOME"?"vs. ":"at ")+e.title);
+add(c,"div","group",(e.group==="JH"?"JUNIOR HIGH":e.group==="MIXED"?"HIGH SCHOOL / JUNIOR HIGH":"HIGH SCHOOL")+(tournament?" | TOURNAMENT":""));
+if(canceled)add(c,"p","cancel","This event has been canceled.");
+const t=add(c,"div","times");for(const pair of e.times){const row=add(t,"div","time");add(row,"span","",pair[0]);add(row,"strong","",pair[1]);}
+if(e.venue)add(c,"p","venue","Location: "+e.venue);
+const matchup=safeURL(e.matchup);
+if(matchup||(!canceled&&e.venue&&/\d+\s+[A-Za-z]/.test(e.venue))){const l=add(c,"div","links");if(!canceled&&e.venue&&/\d+\s+[A-Za-z]/.test(e.venue))link(l,"Directions","https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(e.venue));if(matchup)link(l,"Matchup",matchup)}
+return a;
+}
+function render(){const d=today(),end=plus(d,7);range.textContent=fmt(d,{month:"long",day:"numeric",year:"numeric"})+" - "+fmt(end,{month:"long",day:"numeric",year:"numeric"});const unique=new Map(dataset.events.map(e=>[key(e),e]));const rows=[...unique.values()].filter(e=>(e.endDate||e.date)>=d&&e.date<=end&&(filter==="ALL"||filter===e.side||filter===e.group||(e.group==="MIXED"&&(filter==="HS"||filter==="JH")))).sort((a,b)=>a.date.localeCompare(b.date)||start(a)-start(b));status.textContent="Schedule updated "+fmt(dataset.updated,{month:"short",day:"numeric",year:"numeric"})+" | "+rows.length+" event"+(rows.length===1?"":"s");events.replaceChildren();if(!rows.length)add(events,"div","empty","No events are currently listed for this schedule window and filter.");else for(const e of rows)events.append(card(e,d));}
+document.querySelector(".filters").addEventListener("click",e=>{const b=e.target.closest("button[data-filter]");if(!b)return;filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render()});
+render();setInterval(render,60000);
+// Reload the published HTML periodically to retrieve new commits in long-open embeds.
+setTimeout(()=>{const u=new URL(location.href);u.searchParams.set("refresh",String(Date.now()));location.replace(u.href)},600000);
+})();
+</script></body></html>
